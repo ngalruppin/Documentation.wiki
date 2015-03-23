@@ -4,7 +4,7 @@ The Outbrain Sphere API is a REST API that allows you to obtain web content reco
 The content recommendations that the Sphere API provides are links to web sites or articles, general categories, and specific topics. The recommended sites are curated from among the world’s leading, high-quality content sites. Currently only English-language sites are supported.
 
 “Categories” are general subjects such as “Sports”, “Technology”, “Arts” and so on, which reside in a hierarchy defined by Outbrain. “Topics” are more specific “tag-like” subjects, such as person or company names, or events. Category and topic names are provided in English.
-This page provides a high-level overview of the Sphere API and how to use it. For a more detailed description of the Sphere API methods, please refer to INSERT LINK TO API PAGE.
+This page provides a high-level overview of the Sphere API and how to use it. For a more detailed description of the Sphere API methods, please refer to the [Sphere API Page](http://developers.sphere.com/docs).
 
 # Usage Examples	
 ## Use Case 1	
@@ -13,7 +13,7 @@ This page provides a high-level overview of the Sphere API and how to use it. Fo
 # Workflow Overview	
 ## Getting Recommendations
 By calling the GET method on Sphere’s “recommendations” endpoint, you can request recommended sites, documents (articles within a site), categories or topics. You supply a user ID to this call, so that the results are customized according to the specific user’s interests. You can also supply “filters” on the request, such as requesting only documents that refer to certain topics, or sites that refer to certain categories.
-See INSERT LINK TO API PAGE to learn more about retrieving recommendations.
+See [Sphere API - GET Recommendations](http://developers.sphere.com/docs/#!/Recommendations) to learn more about retrieving recommendations.
 
 ## Getting and Updating User Interests	
 Sphere saves user interests regarding sites, documents, categories and topics. An interest profile is stored for each user, containing the interest status for each type of item. An item’s interest status is one of the following:
@@ -35,8 +35,8 @@ Additional API methods allow you to retrieve all user interest values, or only v
 These are the main entities (also known as “endpoints”) to which the Sphere API refers:
 
 * **Site** – represents a web site, and therefore has a URL attribute.
-* **Document **– represents a web document (specific page/article), and therefore has a URL attribute.
-* **Category **– a single category from the Sphere category hierarchy. Each category has a textual name and a hierarchy “path”, that shows all parent categories of the given category.
+* **Document**– represents a web document (specific page/article), and therefore has a URL attribute.
+* **Category**– a single category from the Sphere category hierarchy. Each category has a textual name and a hierarchy “path”, that shows all parent categories of the given category.
 * **Topic** – a tag-like, specific subject, such as a person name, provided as a textual value.
 
 All recommendations have one of these types. The user can set an interest value for any site, document, category or topic item.
@@ -45,6 +45,7 @@ All recommendations have one of these types. The user can set an interest value 
 REST, HATEOAS, HTTP methods
 
 ## Obtaining and Using the API Key and User ID
+TBD.
 	
 ## GET Parameters
 limit, offset, sort, expand, filter, contextId, endPointId, interestFlag
